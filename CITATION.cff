@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite both the software (this repository) and the accompanying article (see preferred-citation)."
+title: "Bodel und das Modell: code and data"
+type: software
+license: CC-BY-4.0
+repository-code: "https://github.com/mikekestemont/mitueberlieferung"
+# doi: filled in once the Zenodo record is published (use the concept DOI, all versions)
+version: "1.0.0"
+authors:
+  - family-names: "de Bruijn"
+    given-names: Elisabeth
+    affiliation: "University of Antwerp"
+    orcid: "https://orcid.org/0000-0002-4716-5406"
+  - family-names: Kestemont
+    given-names: Mike
+    affiliation: "University of Antwerp"
+    orcid: "https://orcid.org/0000-0003-3590-693X"
+keywords:
+  - multi-text manuscripts
+  - co-transmission
+  - Jean Bodel
+  - chivalric romance
+  - network analysis
+  - medieval literature
+  - computational humanities
+preferred-citation:
+  type: article
+  title: "Bodel und das Modell. Textuelle Vielfalt und Textgemeinschaften in der handschriftlichen Überlieferung französischer und deutscher Heldenerzählungen"
+  # journal / volume / pages: add on acceptance
+  year: 2026 # TODO confirm on acceptance — the article was still in review on 30 Nov 2026
+  authors:
+    - family-names: "de Bruijn"
+      given-names: Elisabeth
+      affiliation: "University of Antwerp"
+      orcid: "https://orcid.org/0000-0002-4716-5406"
+    - family-names: Kestemont
+      given-names: Mike
+      affiliation: "University of Antwerp"
+      orcid: "https://orcid.org/0000-0003-3590-693X"

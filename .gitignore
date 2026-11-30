@@ -15,3 +15,9 @@ validation.log
 
 # matplotlib font cache written by the notebooks
 .mplcache/
+
+# the manuscript and its supplement: the authors' work in progress, kept local
+paper/
+
+# superseded by data/{lang}_works_EdB.xlsx, kept locally
+docs/REVIEW.md

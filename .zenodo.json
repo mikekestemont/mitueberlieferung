@@ -1,0 +1,44 @@
+{
+  "title": "Bodel und das Modell. Textuelle Vielfalt und Textgemeinschaften in der handschriftlichen Überlieferung französischer und deutscher Heldenerzählungen — code and data",
+  "description": "Code and data behind the article \"Bodel und das Modell. Textuelle Vielfalt und Textgemeinschaften in der handschriftlichen Überlieferung französischer und deutscher Heldenerzählungen\" by Elisabeth de Bruijn and Mike Kestemont. The article asks how far Jean Bodel's division of narrative matter into the matières de France, de Bretagne and de Rome corresponds to the patterns in which chivalric and heroic narratives were in fact transmitted together in medieval multi-text manuscripts, comparing the French and the German tradition. The deposit contains the export notebook that builds the analysis tables from the LostMa Heurist database, the analysis notebook that produces every figure and number in the article (co-appearance networks, matière homophily with permutation baselines, Bayesian cohesion models and data-driven community detection), a sensitivity analysis with the Ambraser Heldenbuch removed, the derived data tables for the French and German corpora, the hand-kept matière correction sheets, and the figures as used in the article. The corpus is the LostMa snapshot of 26 August 2026: 313 French and 143 German works with their manuscript witnesses. The underlying metadata are published separately as de Bruijn et al. 2026 (doi:10.5281/zenodo.18793812). Data collection was carried out within the ERC-funded LostMa project (grant agreement 101117408). The notebook code and the repository documentation were written with the help of Anthropic's Claude Opus models, used through Claude Code, and reviewed by the authors; the research questions, the matière assignments and the article are the authors' own. See the README in the accompanying GitHub repository for structure and reproduction instructions.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "deu",
+  "version": "1.0.0",
+  "keywords": [
+    "multi-text manuscripts",
+    "co-transmission",
+    "Mitüberlieferung",
+    "Jean Bodel",
+    "matière de Bretagne",
+    "chivalric romance",
+    "Heldendichtung",
+    "network analysis",
+    "medieval literature",
+    "computational humanities"
+  ],
+  "creators": [
+    { "name": "de Bruijn, Elisabeth", "affiliation": "University of Antwerp", "orcid": "0000-0002-4716-5406" },
+    { "name": "Kestemont, Mike", "affiliation": "University of Antwerp", "orcid": "0000-0003-3590-693X" }
+  ],
+  "grants": [
+    { "id": "101117408" }
+  ],
+  "custom": {
+    "code:codeRepository": "https://github.com/mikekestemont/mitueberlieferung",
+    "code:programmingLanguage": [{ "id": "python" }]
+  },
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/mikekestemont/mitueberlieferung",
+      "scheme": "url"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.5281/zenodo.18793812",
+      "scheme": "doi"
+    }
+  ]
+}
