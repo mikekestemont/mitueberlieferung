@@ -4,7 +4,7 @@ title: "Bodel und das Modell: code and data"
 type: software
 license: CC-BY-4.0
 repository-code: "https://github.com/mikekestemont/mitueberlieferung"
-# doi: filled in once the Zenodo record is published (use the concept DOI, all versions)
+doi: "10.5281/zenodo.24710186" # concept DOI: resolves to the latest version
 version: "1.0.0"
 authors:
   - family-names: "de Bruijn"

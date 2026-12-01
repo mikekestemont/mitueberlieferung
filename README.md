@@ -1,5 +1,7 @@
 # mitueberlieferung
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24710186.svg)](https://doi.org/10.5281/zenodo.24710186)
+
 Code and data behind
 
 > Elisabeth de Bruijn & Mike Kestemont, *Bodel und das Modell. Textuelle Vielfalt und
@@ -66,6 +68,9 @@ versions the notebooks were last run with.
 
 See [`CITATION.cff`](CITATION.cff); the Zenodo deposit metadata is in
 [`.zenodo.json`](.zenodo.json). Please cite both this repository and the article.
+
+This repository is archived on Zenodo: [10.5281/zenodo.24710186](https://doi.org/10.5281/zenodo.24710186)
+(all versions; this version, 1.0.0: [10.5281/zenodo.24710187](https://doi.org/10.5281/zenodo.24710187)).
 
 The underlying corpus metadata are published separately: de Bruijn et al. 2026,
 *Medieval European Chivalric Narratives – Metadata on Stories, Texts and Witnesses*,
