@@ -22,9 +22,6 @@
     { "name": "de Bruijn, Elisabeth", "affiliation": "University of Antwerp", "orcid": "0000-0002-4716-5406" },
     { "name": "Kestemont, Mike", "affiliation": "University of Antwerp", "orcid": "0000-0003-3590-693X" }
   ],
-  "grants": [
-    { "id": "101117408" }
-  ],
   "custom": {
     "code:codeRepository": "https://github.com/mikekestemont/mitueberlieferung",
     "code:programmingLanguage": [{ "id": "python" }]
